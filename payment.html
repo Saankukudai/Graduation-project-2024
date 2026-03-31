@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>health+</title>
+    <link rel="stylesheet">
+    <link rel="icon" href="images/l.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<style>
+    body {
+        background-color: #05091E;
+        margin-top: 110px;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+</style>
+<body>
+    <header>    
+        <nav class="navbar">
+            <span class="hamburger-btn material-symbols-rounded"><i class="fas fa-grip-lines"></i></span>
+            <a href="#" class="logo">
+                <img src="images/l.png" alt="logo">
+                <h2 data-i18n="health">Health+</h2>
+            </a>
+            <ul class="links">
+                <span class="close-btn material-symbols-rounded"><i class="fas fa-times"></i></span>
+                <li><a href="index.html" class="active" data-i18n="home">Home</a></li>
+                <li><a href="About Us.html" data-i18n="about">About us</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false" data-i18n="product">
+                        Product
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item"  href="protein.html" data-i18n="protein" >protein</a></li>
+                        <li><a class="dropdown-item" href="creatine.html" data-i18n="Creatine" >Creatine</a></li>
+                        <li><a class="dropdown-item" href="vitamin.html" data-i18n="vitamin" >vitamin</a></li>
+                    </ul>
+                </li>
+                <li><a href="Contact.html" data-i18n="contact">Contact us</a></li>
+                <button class="button1" id="form-open" data-i18n="Log">Login</button>
+                <li class="nav-item">
+                    <select id="en" class="nav-link">
+                        <option value="en" data-i18n="english">English</option>
+                        <option value="ar" data-i18n="arabic">Arabic</option>
+                    </select>
+                </li>
+            </ul>
+            <!-- <button class="login-btn" data-i18n="Log">LOG IN</button> -->
+        </nav>
+    </header>
+    <!-- End Nav -->
+<!-- ......start login............. -->
+ <!-- Home -->
+ <section class="home">
+    <div class="form_container">
+      <i class="uil uil-times form_close"></i>
+      <!-- Login From -->
+      <div class="form login_form">
+        <form action="#">
+          <h2>Login</h2>
+
+          <div class="input_box">
+            <input type="email" placeholder="Enter your email" required />
+            <i class="uil uil-envelope-alt email"></i>
+          </div>
+          <div class="input_box">
+            <input type="password" placeholder="Enter your password" required />
+            <i class="uil uil-lock password"></i>
+            <i class="uil uil-eye-slash pw_hide"></i>
+          </div>
+
+          <div class="option_field">
+            <span class="checkbox">
+              <input type="checkbox" id="check" />
+              <label for="check">Remember me</label>
+            </span>
+            <a href="Forgot-password.html" class="forgot_pw">Forgot password?</a>
+          </div>
+
+          <button class="button">Login Now</button>
+
+          <div class="login_signup">Don't have an account? <a href="#" id="signup">Signup</a></div>
+        </form>
+      </div>
+
+      <!-- Signup From -->
+      <div class="form signup_form">
+        <form action="#">
+          <h2>Signup</h2>
+
+          <div class="input_box">
+            <input type="email" placeholder="Enter your email" required />
+            <i class="uil uil-envelope-alt email"></i>
+          </div>
+          <div class="input_box">
+            <input type="password" placeholder="Create password" required />
+            <i class="uil uil-lock password"></i>
+            <i class="uil uil-eye-slash pw_hide"></i>
+          </div>
+          <div class="input_box">
+            <input type="password" placeholder="Confirm password" required />
+            <i class="uil uil-lock password"></i>
+            <i class="uil uil-eye-slash pw_hide"></i>
+          </div>
+
+          <button class="button">Signup Now</button>
+
+          <div class="login_signup">Already have an account? <a href="#" id="login">Login</a></div>
+        </form>
+      </div>
+    </div>
+  </section>
+ 
+
+<!-- ......end login............. -->
+
+<!-- start payment -->
+<section_123>
+	<div class="df3">   
+		<div class="left">
+			<h3 data-i18n="Payment">Payment page</h3>
+			<form>
+				<h5 data-i18n="name">Full name</h5>
+				<input type="text" name="" placeholder="">
+				 <h5 data-i18n="Email">Email</h5>
+				<input type="text" name="" placeholder="">
+
+				<h5 data-i18n="Address">Address</h5> 
+				<input type="text" name="" placeholder="">
+				
+				 <h5 data-i18n="City">City</h5>
+				<input type="text" name="" placeholder="">
+				<div id="zip">
+					<!-- <label>
+						State
+						<select>
+							<option>Choose State..</option>
+							<option>Rajasthan</option>
+							<option>Hariyana</option>
+							<option>Uttar Pradesh</option>
+							<option>Madhya Pradesh</option>
+						</select>
+					</label>
+						<label>
+						Zip code
+						<input type="number" name="" placeholder="Zip code">
+					</label> -->
+				</div>
+			</form>
+		</div>
+		<div class="right">
+			<!-- <h3>PAYMENT</h3> -->
+			<form >
+        <h5 data-i18n="Accepted">Accepted Card</h5> 
+				<!-- Accepted Card <br> -->
+				<img src="image/card1.png" width="100">
+				<img src="image/card2.png" width="50">
+				<br><br>
+
+				<h6 data-i18n="Credit">Credit card number</h6> 
+			<input type="text" name="" placeholder="">
+				
+				<h6 data-i18n="Exp">Exp month</h6>
+				<input type="text" name="" placeholder="">
+				<div id="zip">
+					<label>
+						<h6>Exp year</h6> 
+						<select>
+							<option>Choose Year..</option>
+							<option>2000</option>
+							<option>2001</option>
+							<option>2002</option>
+							<option>2003</option>
+							<option>2004</option>
+							<option>2005</option>
+							<option>2006</option>
+							<option>2007</option>
+							<option>2008</option>
+							<option>2009</option>
+							<option>2010</option>
+							<option>2012</option>
+							<option>2013</option>
+							<option>2014</option>
+							<option>2015</option>
+							<option>2016</option>
+							<option>2017</option>
+							<option>2018</option>
+							<option>2019</option>
+							<option>2020</option>
+							<option>2021</option>
+							<option>2022</option>
+							<option>2023</option>
+							<option>2024</option>
+						</select>
+					</label>
+						<label>
+						CVV
+						<input type="number" name="" placeholder="">
+					</label>
+				</div>
+			</form>
+			<input  type="submit" name=""  value="Buy now">
+		</div>
+	</div>
+</section_123>
+<!-- end payment -->
+
+    <div class="form-popup"></div>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12 col-md-6">
+                    <h6 data-i18n="About">About</h6>
+                    <p data-i18n="pabout">
+                        موقع مكملات غذائية هو وجهتك الموثوقة لاستكشاف وتحديد أفضل المكملات الغذائية التي تلبي احتياجاتك
+                    </p>
+                    <hr />
+                       
+                    <p data-i18n="pabout1">
+                        التحقق من الجودة والتأثير الفعّال نحن نساعدك علي تحقيق هدفك ونوفر لك جميع احتياجات جسمك اليومية
+                    </p>
+                </div>
+
+                <div class="col-xs-6 col-md-6">
+                    <h6 data-i18n="ah1">Branches</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Cairo</a></li>
+                        <li><a href="#">Giza</a></li> 
+                        <br>
+                        <hr>
+                        <h6 data-i18n="ah12">nasayih</h6>
+                        <li><a href="nasayih.html">Tips page</a></li> 
+
+                    </ul>
+                </div>
+            </div>
+            <hr>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 col-sm-6 ">
+                    <p class="copyright-text">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:01033572895"> Call Us: 01033572895</a>
+                        <br>
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:ahmedcheck6699@gmail.com"> <span class="text">ahmedcheck6699@gmail.com</span></a>
+                    </p>
+                </div>
+
+                <div class="col-md-4 col-sm-6 ">
+                    <br>
+                    <br>
+                    <ul class="social-icons">
+                        <li><a class="facebook" href="https://www.facebook.com/Ahmed11ibrahem/" target="_blank"><i class="fab fa-facebook"></i></a></li>
+                        <li><a class="twitter" href="https://www.facebook.com/Ahmed11ibrahem/" target="_blank"><i class="fab fa-twitter"></i></a></li>
+                        <li><a class="instagram" href="https://www.facebook.com/Ahmed11ibrahem/" target="_blank"><i class="fab fa-instagram"></a></i>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- <?php
+    include('footer.php');
+    ?> -->
+
+    <!-- End Footer -->
+
+
+</body>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery-3.6.0.js"></script>
+<script src="js/lang.js"></script>
+<script src="js/script.js"></script>
+</html>

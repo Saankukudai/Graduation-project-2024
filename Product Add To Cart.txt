@@ -1,0 +1,189 @@
+<section class="main-section">
+            <div class="product-container">
+                <!-- <h3>popular laptops</h3> -->
+                <div class="products">
+                    <div class="product">
+                        <div class="product-under">
+                            <figure class="product-image">
+                                <img src="Img/laptop-1.jpg" alt="popular labtops and computers" />
+                                <div class="product-over">
+                                    <button class="btn btn-small addToCart"
+                                            data-product-id="1" data-i18n="add">
+                                        <i class="fas fa-cart-plus"></i>Add
+                                        to cart
+                                    </button>
+
+
+                                </div>
+                            </figure>
+                            <div class="product-summary">
+                                <h4 class="productName" data-i18n="antibacterialointment">Antibacterial ointment</h4>
+                                <span class="stars"></span>
+                                <h6 class="price">
+                                    <span class="priceValue"> 30</span> <span class="priceValue" data-i18n="oprice"></span>
+                                </h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product">
+                        <div class="product-under">
+                            <figure class="product-image">
+                                <img src="Img/laptop-2.jpg"  style="height: 248px; width: 200px;" alt="popular labtops and computers" />
+                                <div class="product-over">
+                                    <button class="btn btn-small addToCart"
+                                            data-product-id="2" data-i18n="add">
+                                        <i class="fas fa-cart-plus"></i>Add
+                                        to cart
+                                    </button>
+
+                                </div>
+                            </figure>
+                            <div class="product-summary">
+                                <h4 class="productName" data-i18n="catl">Cat Litter</h4>
+                                <span class="stars"></span>
+                                <h6 class="price">
+                                    <span class="priceValue"> 495</span> <span class="priceValue" data-i18n="lprice"></span>
+                                </h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product">
+                        <div class="product-under">
+                            <figure class="product-image">
+                                <img src="Img/laptop-3.jpg" alt="popular labtops and computers" />
+                                <div class="product-over">
+                                    <button class="btn btn-small addToCart"
+                                            data-product-id="3" data-i18n="add">
+                                        <i class="fas fa-cart-plus"></i>Add
+                                        to cart
+                                    </button>
+                                </div>
+                            </figure>
+                            <div class="product-summary">
+                                <h4 class="productName" data-i18n="catbed">Plush cat bed</h4>
+                                <span class="stars"></span>
+                                <h6 class="price">
+                                    <span class="priceValue"> 300</span> <span class="priceValue" data-i18n="cprice"></span>
+                                </h6>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product">
+                        <div class="product-under">
+                            <figure class="product-image">
+                                <img src="Img/laptop-4.jpg" alt="popular labtops and computers" />
+                                <div class="product-over">
+                                    <button class="btn btn-small addToCart"
+                                            data-product-id="4" data-i18n="add">
+                                        <i class="fas fa-cart-plus"></i>Add
+                                        to cart
+                                    </button>
+                                </div>
+                            </figure>
+                            <div class="product-summary">
+                                <h4 class="productName" data-i18n="foodbowl">food bowl</h4>
+                                <span class="stars"></span>
+                                <h6 class="price">
+                                    <span class="priceValue"> 100</span> <span class="priceValue" data-i18n="fprice"></span>
+                                </h6>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="product">
+                        <div class="product-under">
+                            <figure class="product-image">
+                                <img src="Img/444.jpg" alt="popular labtops and computers" />
+                                <div class="product-over">
+                                    <button class="btn btn-small addToCart"
+                                            data-product-id="4" data-i18n="add">
+                                        <i class="fas fa-cart-plus"></i>Add
+                                        to cart
+                                    </button>
+                                </div>
+                            </figure>
+                            <div class="product-summary">
+                                <h4 class="productName" data-i18n="comb">Comb</h4>
+                                <span class="stars"></span>
+                                <h6 class="price">
+                                    <span class="priceValue"> 50</span>  <span data-i18n="coprice">  </span>
+                                </h6>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="product">
+                        <div class="product-under">
+                            <figure class="product-image">
+                                <img src="Img/445.jpg" alt="popular labtops and computers" />
+                                <div class="product-over">
+                                    <button class="btn btn-small addToCart"
+                                            data-product-id="4" data-i18n="add">
+                                        <i class="fas fa-cart-plus"></i>Add
+                                        to cart
+                                    </button>
+                                </div>
+                            </figure>
+                            <div class="product-summary">
+                                <h4 class="productName" data-i18n="clippers">Sharp </h4>
+                                <span class="stars"></span>
+                                <h6 class="price">
+                                    <span class="priceValue"> 80</span> <span data-i18n="cliprice"></span>
+                                </h6>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="product">
+                        <div class="product-under">
+                            <figure class="product-image">
+                                <img src="Img/446.jpg" alt="popular labtops and computers" />
+                                <div class="product-over">
+                                    <button class="btn btn-small addToCart"
+                                            data-product-id="4" data-i18n="add">
+                                        <i class="fas fa-cart-plus"></i>Add
+                                        to cart
+                                    </button>
+                                </div>
+                            </figure>
+                            <div class="product-summary">
+                                <h4 class="productName" data-i18n="ball">Ball</h4>
+                                <span class="stars"></span>
+                                <h6 class="price">
+                                    <span class="priceValue"> 25</span>   <span data-i18n="bprice"></span>
+                                </h6>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="product">
+                        <div class="product-under">
+                            <figure class="product-image">
+                                <img src="Img/447.jpg" alt="popular labtops and computers" />
+                                <div class="product-over">
+                                    <button class="btn btn-small addToCart"
+                                            data-product-id="4" data-i18n="add">
+                                        <i class="fas fa-cart-plus"></i>Add
+                                        to cart
+                                    </button>
+                                </div>
+                            </figure>
+                            <div class="product-summary">
+                                <h4 class="productName" data-i18n="spray">spray</h4>
+                                <span class="stars"></span>
+                                <h6 class="price">
+                                    <span class="priceValue"> 60 </span> <span data-i18n="sprice"></span>
+                                </h6>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
